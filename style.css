@@ -527,7 +527,6 @@ footer {
     width: 240px;
     height: 240px;
   }
-}
 
 @media (max-width: 768px) {
   .navbar { padding: 0 1.25rem; }
@@ -594,4 +593,5 @@ footer {
   }
 
   .reveal { opacity: 1; transform: none; }
+}
 }
